@@ -2,7 +2,7 @@
 
 An interactive web dashboard for estimating a logistics company's annual carbon emissions and testing practical ways to reduce them.
 
-Built as a student project exploring how software and data visualisation can make an environmental problem easier to understand: where emissions come from, which sources matter most, and how much difference a change in behaviour or technology could make.
+Developed for an **AI competition** as a student project exploring how software and data visualisation can make an environmental problem easier to understand: where emissions come from, which sources matter most, and how much difference a change in behaviour or technology could make.
 
 ## What it does
 
